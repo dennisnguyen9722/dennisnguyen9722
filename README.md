@@ -68,18 +68,6 @@ const dennis = {
 - ✅ Achieved **95% bug-free deployment** through comprehensive testing
 - ⚡ Optimized React performance - **60% fewer re-renders**
 
-## 📊 GitHub Stats
-
-<div align="center">
-  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dennisnguyen9722&show_icons=true&theme=radical&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dennisnguyen9722&layout=compact&theme=radical&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dennisnguyen9722&theme=radical&hide_border=true)
-
-</div>
-
 ## 🏆 Featured Projects
 
 ### 🎯 [Portfolio Website](https://myporfolio-fawn-one.vercel.app)
